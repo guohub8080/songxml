@@ -1,0 +1,85 @@
+{
+  "name": "songxml",
+  "version": "0.0.0",
+  "description": "A JSX-based score notation generator.",
+  "type": "module",
+  "main": "./dist/cjs/index.cjs",
+  "module": "./dist/esm/index.mjs",
+  "types": "./dist/types/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/esm/index.mjs",
+      "require": "./dist/cjs/index.cjs",
+      "types": "./dist/types/index.d.ts"
+    },
+    "./engine": {
+      "import": "./dist/esm/engine/index.mjs",
+      "require": "./dist/cjs/engine/index.cjs",
+      "types": "./dist/types/engine/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "sideEffects": [
+    "./dist/esm/engine/index.mjs",
+    "./dist/cjs/engine/index.cjs",
+    "./dist/esm/stream/Voice.mjs",
+    "./dist/cjs/stream/Voice.cjs",
+    "./dist/esm/converter/index.mjs",
+    "./dist/cjs/converter/index.cjs"
+  ],
+  "scripts": {
+    "dev": "vite --config vite.playground.config.ts",
+    "build": "vite build && tsc --emitDeclarationOnly",
+    "build:playground": "vite build --config vite.playground.config.ts",
+    "test": "vitest",
+    "test:ui": "vitest --ui",
+    "test:run": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "typecheck:test": "tsc --noEmit -p tsconfig.test.json"
+  },
+  "keywords": [
+    "musicxml",
+    "jsx",
+    "generator",
+    "music"
+  ],
+  "author": "",
+  "license": "MIT",
+  "packageManager": "pnpm@11.9.0",
+  "devDependencies": {
+    "@tonejs/midi": "^2.0.28",
+    "@types/lodash": "^4.17.24",
+    "@types/node": "^26.0.1",
+    "@types/react": "^19.2.15",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.2",
+    "@vitest/ui": "^4.1.7",
+    "jsdom": "^29.1.1",
+    "opensheetmusicdisplay": "^2.0.0",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "react-router-dom": "^7.16.0",
+    "tone": "^15.1.22",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.14",
+    "vitest": "^4.1.7",
+    "ws": "^8.21.0"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "fflate": "^0.8.3",
+    "fraction.js": "^5.3.4",
+    "lodash": "^4.18.1",
+    "midi-file": "^1.2.4"
+  }
+}

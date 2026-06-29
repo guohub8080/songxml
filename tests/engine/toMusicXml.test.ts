@@ -1,0 +1,82 @@
+import { describe, it, expect } from 'vitest'
+import { GeneralObjectExporter } from '@engine/musicxml/toMusicXml'
+import { Score, Part, Note, Rest, Chord, TrebleClef, KeySignature, TimeSignature, MetronomeMark, Dynamic } from '../../src/engine/index'
+
+describe('GeneralObjectExporter', () => {
+  it('完整 MusicXML 文档', () => {
+    const s = new Score({ title: 'Test' })
+    const p = new Part({ id: 'P1' })
+    p.append(new TrebleClef())
+    p.append(new KeySignature({ fifths: 2 }))
+    p.append(new TimeSignature({ beats: 4, beatType: 4 }))
+    p.append(new MetronomeMark({ number: 120 }))
+    p.append(new Note('C4', { duration: 1 }))
+    p.append(new Note('D4', { duration: 1 }))
+    p.append(new Note('E4', { duration: 1 }))
+    p.append(new Note('F4', { duration: 1 }))
+    s.append(p)
+    const xml = new GeneralObjectExporter(s).parse()
+    expect(xml.startsWith('<?xml version="1.0" encoding="UTF-8"?>')).toBe(true)
+    expect(xml).toContain('<score-partwise version="4.0">')
+    expect(xml).toContain('</score-partwise>')
+    expect(xml).toContain('<work-title>Test</work-title>')
+    expect(xml).toContain('<software>SongXML Builder</software>')
+    expect(xml).toContain('<scaling>')
+    expect(xml).toContain('<divisions>10080</divisions>')
+    expect(xml).toContain('<fifths>2</fifths>')
+    expect(xml).toContain('<part id="P1">')
+    expect(xml).toContain('<measure implicit="no" number="1">')
+    expect(xml).toContain('<sound tempo="120"')
+  })
+
+  it('多声部', () => {
+    const s = new Score()
+    const p1 = new Part({ id: 'P1' })
+    p1.append(new Note('C4', { duration: 1 }))
+    s.append(p1)
+    const p2 = new Part({ id: 'P2' })
+    p2.append(new Note('E4', { duration: 1 }))
+    s.append(p2)
+    const xml = new GeneralObjectExporter(s).parse()
+    expect(xml).toContain('<part id="P1">')
+    expect(xml).toContain('<part id="P2">')
+  })
+
+  it('和弦 + 休止', () => {
+    const s = new Score()
+    const p = new Part({ id: 'P1' })
+    p.append(new TimeSignature({ beats: 4, beatType: 4 }))
+    p.append(new Note('C4', { duration: 1 }))
+    p.append(new Rest({ duration: 1 }))
+    p.append(new Chord(['C4', 'E4', 'G4'], { duration: 2 }))
+    s.append(p)
+    const xml = new GeneralObjectExporter(s).parse()
+    expect(xml).toContain('<rest')
+    const chordCount = (xml.match(/<chord \/>/g) || []).length
+    expect(chordCount).toBe(2)
+  })
+
+  it('力度', () => {
+    const s = new Score()
+    const p = new Part({ id: 'P1' })
+    p.append(new TimeSignature({ beats: 4, beatType: 4 }))
+    p.append(new Note('C4', { duration: 1 }))
+    p.append(new Dynamic('f'))
+    p.append(new Note('D4', { duration: 1 }))
+    p.append(new Note('E4', { duration: 1 }))
+    p.append(new Note('F4', { duration: 1 }))
+    s.append(p)
+    const xml = new GeneralObjectExporter(s).parse()
+    expect(xml).toContain('<dynamics default-x="-36" default-y="-80"><f /></dynamics>')
+  })
+
+  it('导出结果不含非法标签 unsupported / identification-group', () => {
+    const s = new Score()
+    const p = new Part({ id: 'P1' })
+    p.append(new Note('C4', { duration: 1 }))
+    s.append(p)
+    const xml = new GeneralObjectExporter(s).parse()
+    expect(xml).not.toContain('<unsupported')
+    expect(xml).not.toContain('identification-group')
+  })
+})

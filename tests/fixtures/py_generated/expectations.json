@@ -1,0 +1,1098 @@
+{
+  "d_major_chord_rest": {
+    "attributes": {
+      "divisions": "10080",
+      "fifths": "2",
+      "beats": "4",
+      "beat_type": "4",
+      "clef_sign": "G",
+      "clef_line": "2"
+    },
+    "notes": [
+      {
+        "step": "C",
+        "octave": "4",
+        "alter": "1",
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null
+      },
+      {
+        "step": "D",
+        "octave": "4",
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null
+      },
+      {
+        "step": "E",
+        "octave": "4",
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null
+      },
+      {
+        "step": "F",
+        "octave": "4",
+        "alter": "1",
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null
+      },
+      {
+        "step": "D",
+        "octave": "4",
+        "alter": null,
+        "duration": "20160",
+        "type": "half",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null
+      },
+      {
+        "step": "F",
+        "octave": "4",
+        "alter": "1",
+        "duration": "20160",
+        "type": "half",
+        "is_rest": false,
+        "is_chord_member": true,
+        "accidental": null,
+        "tuplet": null
+      },
+      {
+        "step": "A",
+        "octave": "4",
+        "alter": null,
+        "duration": "20160",
+        "type": "half",
+        "is_rest": false,
+        "is_chord_member": true,
+        "accidental": null,
+        "tuplet": null
+      },
+      {
+        "step": null,
+        "octave": null,
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": true,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null
+      },
+      {
+        "step": "G",
+        "octave": "4",
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null
+      }
+    ]
+  },
+  "triplet_dotted_tie": {
+    "attributes": {
+      "divisions": "10080",
+      "beats": "4",
+      "beat_type": "4",
+      "clef_sign": "G",
+      "clef_line": "2"
+    },
+    "notes": [
+      {
+        "step": "E",
+        "octave": "4",
+        "alter": null,
+        "duration": "3360",
+        "type": "eighth",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": "3/2"
+      },
+      {
+        "step": "F",
+        "octave": "4",
+        "alter": null,
+        "duration": "3360",
+        "type": "eighth",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": "3/2"
+      },
+      {
+        "step": "G",
+        "octave": "4",
+        "alter": null,
+        "duration": "3360",
+        "type": "eighth",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": "3/2"
+      },
+      {
+        "step": "A",
+        "octave": "4",
+        "alter": null,
+        "duration": "15120",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null
+      },
+      {
+        "step": "B",
+        "octave": "4",
+        "alter": null,
+        "duration": "15120",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null
+      },
+      {
+        "step": "C",
+        "octave": "5",
+        "alter": null,
+        "duration": "20160",
+        "type": "half",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null
+      },
+      {
+        "step": null,
+        "octave": null,
+        "alter": null,
+        "duration": "20160",
+        "type": "half",
+        "is_rest": true,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null
+      }
+    ]
+  },
+  "flat_key_signature": {
+    "attributes": {
+      "divisions": "10080",
+      "fifths": "-5",
+      "beats": "3",
+      "beat_type": "4",
+      "clef_sign": "F",
+      "clef_line": "4"
+    },
+    "notes": [
+      {
+        "step": "B",
+        "octave": "2",
+        "alter": "-1",
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null
+      },
+      {
+        "step": "D",
+        "octave": "3",
+        "alter": "0",
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null
+      },
+      {
+        "step": "F",
+        "octave": "3",
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null
+      },
+      {
+        "step": "E",
+        "octave": "3",
+        "alter": "-1",
+        "duration": "20160",
+        "type": "half",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null
+      },
+      {
+        "step": null,
+        "octave": null,
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": true,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null
+      }
+    ]
+  },
+  "fixture_4": {
+    "attributes": {
+      "divisions": "10080",
+      "times": [
+        {
+          "beats": "4",
+          "beat_type": "4"
+        },
+        {
+          "beats": "3",
+          "beat_type": "4"
+        },
+        {
+          "beats": "2",
+          "beat_type": "4"
+        }
+      ]
+    },
+    "notes": [
+      {
+        "step": "C",
+        "octave": "4",
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      },
+      {
+        "step": "D",
+        "octave": "4",
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      },
+      {
+        "step": "E",
+        "octave": "4",
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      },
+      {
+        "step": "F",
+        "octave": "4",
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      },
+      {
+        "step": "G",
+        "octave": "4",
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      },
+      {
+        "step": "A",
+        "octave": "4",
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      },
+      {
+        "step": "B",
+        "octave": "4",
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      },
+      {
+        "step": "C",
+        "octave": "5",
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      },
+      {
+        "step": "D",
+        "octave": "5",
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      }
+    ],
+    "dynamics": [],
+    "ties": []
+  },
+  "fixture_5": {
+    "attributes": {
+      "divisions": "10080",
+      "times": [
+        {
+          "beats": "4",
+          "beat_type": "4"
+        }
+      ]
+    },
+    "notes": [
+      {
+        "step": "C",
+        "octave": "4",
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      },
+      {
+        "step": "D",
+        "octave": "4",
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      },
+      {
+        "step": "E",
+        "octave": "4",
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      },
+      {
+        "step": "F",
+        "octave": "4",
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      }
+    ],
+    "dynamics": [
+      "p",
+      "mf",
+      "ff"
+    ],
+    "ties": []
+  },
+  "fixture_6": {
+    "attributes": {
+      "divisions": "10080",
+      "times": [
+        {
+          "beats": "4",
+          "beat_type": "4"
+        }
+      ]
+    },
+    "notes": [
+      {
+        "step": "C",
+        "octave": "4",
+        "alter": null,
+        "duration": "20160",
+        "type": "half",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      },
+      {
+        "step": "E",
+        "octave": "4",
+        "alter": null,
+        "duration": "20160",
+        "type": "half",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      },
+      {
+        "step": "G",
+        "octave": "3",
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      },
+      {
+        "step": "G",
+        "octave": "3",
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      },
+      {
+        "step": "G",
+        "octave": "3",
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      },
+      {
+        "step": "G",
+        "octave": "3",
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      }
+    ],
+    "dynamics": [],
+    "ties": []
+  },
+  "fixture_7": {
+    "attributes": {
+      "divisions": "10080",
+      "times": [
+        {
+          "beats": "4",
+          "beat_type": "4"
+        }
+      ]
+    },
+    "notes": [
+      {
+        "step": "C",
+        "octave": "4",
+        "alter": null,
+        "duration": "40320",
+        "type": "whole",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      },
+      {
+        "step": null,
+        "octave": null,
+        "alter": null,
+        "duration": "40320",
+        "type": null,
+        "is_rest": true,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      },
+      {
+        "step": null,
+        "octave": null,
+        "alter": null,
+        "duration": "40320",
+        "type": null,
+        "is_rest": true,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      },
+      {
+        "step": null,
+        "octave": null,
+        "alter": null,
+        "duration": "40320",
+        "type": null,
+        "is_rest": true,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      },
+      {
+        "step": null,
+        "octave": null,
+        "alter": null,
+        "duration": "40320",
+        "type": null,
+        "is_rest": true,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      },
+      {
+        "step": "D",
+        "octave": "4",
+        "alter": null,
+        "duration": "40320",
+        "type": "whole",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      }
+    ],
+    "dynamics": [],
+    "ties": []
+  },
+  "fixture_8": {
+    "attributes": {
+      "divisions": "10080",
+      "times": [
+        {
+          "beats": "4",
+          "beat_type": "4"
+        }
+      ]
+    },
+    "notes": [
+      {
+        "step": "C",
+        "octave": "4",
+        "alter": null,
+        "duration": "20160",
+        "type": "half",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": "start"
+      },
+      {
+        "step": "C",
+        "octave": "4",
+        "alter": null,
+        "duration": "20160",
+        "type": "half",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": "stop"
+      }
+    ],
+    "dynamics": [],
+    "ties": []
+  },
+  "fixture_9": {
+    "attributes": {
+      "divisions": "10080",
+      "times": [
+        {
+          "beats": "4",
+          "beat_type": "4"
+        },
+        {
+          "beats": "4",
+          "beat_type": "4"
+        }
+      ]
+    },
+    "notes": [
+      {
+        "step": "C",
+        "octave": "4",
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      },
+      {
+        "step": "D",
+        "octave": "4",
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      },
+      {
+        "step": "E",
+        "octave": "4",
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      },
+      {
+        "step": "F",
+        "octave": "4",
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      },
+      {
+        "step": "C",
+        "octave": "2",
+        "alter": null,
+        "duration": "20160",
+        "type": "half",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      },
+      {
+        "step": "G",
+        "octave": "2",
+        "alter": null,
+        "duration": "20160",
+        "type": "half",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      }
+    ],
+    "dynamics": [],
+    "ties": []
+  },
+  "fixture_11": {
+    "attributes": {
+      "divisions": "10080"
+    },
+    "notes": [
+      {
+        "step": "C",
+        "octave": "4",
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "tuplet": null,
+        "tie": null,
+        "alter": null,
+        "accidental": null
+      },
+      {
+        "step": "D",
+        "octave": "4",
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "tuplet": null,
+        "tie": null,
+        "alter": null,
+        "accidental": null
+      },
+      {
+        "step": "E",
+        "octave": "4",
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "tuplet": null,
+        "tie": null,
+        "alter": null,
+        "accidental": null
+      },
+      {
+        "step": "F",
+        "octave": "4",
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "tuplet": null,
+        "tie": null,
+        "alter": null,
+        "accidental": null
+      }
+    ],
+    "dynamics": [],
+    "articulations": [],
+    "ornaments": [],
+    "slurs": [],
+    "lyrics": [],
+    "metronome": null,
+    "repeats": [],
+    "grace": 0
+  },
+  "fixture_12": {
+    "attributes": {
+      "divisions": "10080"
+    },
+    "notes": [
+      {
+        "step": "C",
+        "octave": "4",
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "tuplet": null,
+        "tie": null,
+        "alter": null,
+        "accidental": null
+      },
+      {
+        "step": "D",
+        "octave": "4",
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "tuplet": null,
+        "tie": null,
+        "alter": null,
+        "accidental": null
+      },
+      {
+        "step": "E",
+        "octave": "4",
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "tuplet": null,
+        "tie": null,
+        "alter": null,
+        "accidental": null
+      },
+      {
+        "step": "F",
+        "octave": "4",
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "tuplet": null,
+        "tie": null,
+        "alter": null,
+        "accidental": null
+      }
+    ],
+    "dynamics": [],
+    "articulations": [],
+    "ornaments": [],
+    "slurs": [
+      "start",
+      "stop"
+    ],
+    "lyrics": [],
+    "metronome": null,
+    "repeats": [],
+    "grace": 0
+  },
+  "fixture_13": {
+    "attributes": {
+      "divisions": "10080"
+    },
+    "notes": [
+      {
+        "step": "C",
+        "octave": "4",
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "tuplet": null,
+        "tie": null,
+        "alter": null,
+        "accidental": null
+      },
+      {
+        "step": "D",
+        "octave": "4",
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "tuplet": null,
+        "tie": null,
+        "alter": null,
+        "accidental": null
+      },
+      {
+        "step": "E",
+        "octave": "4",
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "tuplet": null,
+        "tie": null,
+        "alter": null,
+        "accidental": null
+      },
+      {
+        "step": "F",
+        "octave": "4",
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "tuplet": null,
+        "tie": null,
+        "alter": null,
+        "accidental": null
+      }
+    ],
+    "dynamics": [],
+    "articulations": [],
+    "ornaments": [],
+    "slurs": [],
+    "lyrics": [
+      "你",
+      "好",
+      "世",
+      "界"
+    ],
+    "metronome": null,
+    "repeats": [],
+    "grace": 0
+  },
+  "fixture_14": {
+    "attributes": {
+      "divisions": "10080"
+    },
+    "notes": [
+      {
+        "step": "C",
+        "octave": "4",
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "tuplet": null,
+        "tie": null,
+        "alter": null,
+        "accidental": null
+      },
+      {
+        "step": "D",
+        "octave": "4",
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "tuplet": null,
+        "tie": null,
+        "alter": null,
+        "accidental": null
+      },
+      {
+        "step": "E",
+        "octave": "4",
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "tuplet": null,
+        "tie": null,
+        "alter": null,
+        "accidental": null
+      },
+      {
+        "step": "F",
+        "octave": "4",
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "tuplet": null,
+        "tie": null,
+        "alter": null,
+        "accidental": null
+      }
+    ],
+    "dynamics": [],
+    "articulations": [],
+    "ornaments": [],
+    "slurs": [],
+    "lyrics": [],
+    "metronome": "120",
+    "repeats": [],
+    "grace": 0
+  },
+  "fixture_10": {
+    "attributes": {
+      "divisions": "10080"
+    },
+    "notes": [
+      {
+        "step": "C",
+        "octave": "4",
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      },
+      {
+        "step": "D",
+        "octave": "4",
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      },
+      {
+        "step": "E",
+        "octave": "4",
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      },
+      {
+        "step": "F",
+        "octave": "4",
+        "alter": null,
+        "duration": "10080",
+        "type": "quarter",
+        "is_rest": false,
+        "is_chord_member": false,
+        "accidental": null,
+        "tuplet": null,
+        "tie": null
+      }
+    ],
+    "dynamics": [],
+    "articulations": [
+      "staccato",
+      "accent",
+      "tenuto",
+      "fermata"
+    ],
+    "ornaments": [],
+    "slurs": [],
+    "lyrics": [],
+    "metronome": null,
+    "repeats": [],
+    "grace": 0
+  }
+}

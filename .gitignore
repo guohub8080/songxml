@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-playground
+*.log
+.DS_Store
+dev_temp
+
+# AI 约定文件（本地，不入库）
+AGENTS.md
+CLAUDE.md

@@ -1,0 +1,6 @@
+export { Stream } from './base'
+export { StreamCore } from './core'
+export { Score, Part } from './Score'
+export type { I_ScoreConfig, I_PartConfig, T_KeyConfig, T_TimeConfig, T_ClefConfig } from './Score'
+export { Measure, Voice } from './measure'
+export { makeNotation } from './makeNotation'
